@@ -1,0 +1,6 @@
+{
+  "name": "PhishGuard AI",
+  "description": "An intelligent email security analyzer that detects phishing attempts, suspicious links, and social engineering patterns using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Content Analysis", "Security Auditing"]
+}
